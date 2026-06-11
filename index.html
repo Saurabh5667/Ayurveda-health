@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayurveda Registration & Prescription</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>  
+    <div class="container" id="registrationContainer">
+        <h1 style="text-decoration: underline;">~Ayurveda Health-Friend~</h1>
+        <form id="ayurvedaForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="number">Phone Number:</label>
+            <input type="text" id="number" name="number" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="" disabled selected>Select</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+            <label for="disease">Disease/Condition:</label>
+            <select id="disease" name="disease" required>
+                <option value="" disabled selected>Select a Condition</option>
+                <option value="cold">Cold</option>
+                <option value="fever">Fever</option>
+                <option value="acidity">Acidity</option>
+                <option value="skin disease">Skin Disease</option>
+                <option value="headache">Headache</option>
+                <option value="diabetes">Diabetes</option>
+                <option value="constipation">Constipation</option>
+                <option value="hypertension">Hypertension</option>
+                <option value="arthritis">Arthritis</option>
+                <option value="asthma">Asthma</option>
+                <option value="migraine">Migraine</option>
+                <option value="obesity">Obesity</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <div class="container hidden" id="prescriptionContainer">
+        <h1>Medicine & Prescription</h1>
+        <p>Dear <span id="userName"></span>,</p>
+        <p>Based on your condition <span id="userDisease" class="highlight"></span>, here is a suggested prescription:</p>
+        <p id="medicine"></p>
+        <button type="button" onclick="restartForm()">Back</button>
+    </div>
+    <script src="script.js"></script>
+    </body>
+</html>
